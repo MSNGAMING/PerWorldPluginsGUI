@@ -6,7 +6,7 @@
 
     <groupId>com.pwp.gui</groupId>
     <artifactId>PerWorldPluginsGUI</artifactId>
-    <version>1.2.1</version>
+    <version>1.2.2</version>
     <packaging>jar</packaging>
 
     <!--
@@ -62,13 +62,13 @@
             <properties>
                 <!-- 26.x servers require Java 25 -->
                 <maven.compiler.release>25</maven.compiler.release>
-                <plugin.apiVersion>26.3</plugin.apiVersion>
+                <plugin.apiVersion>26.4</plugin.apiVersion>
                 <!--
                     Replace the build number below with the latest stable build
                     from https://repo.papermc.io/repository/maven-public/
                     (io/papermc/paper/paper-api/)
                 -->
-                <paper.version>26.3.build.90-stable</paper.version>
+                <paper.version>26.4.build.53-alpha</paper.version>
             </properties>
             <repositories>
                 <repository>
@@ -121,7 +121,7 @@
                 <configuration>
                     <archive>
                         <manifestEntries>
-                            <Built-By>PerWorldPluginsGUI</Built-By>
+                            <Built-By>FrostByte</Built-By>
                         </manifestEntries>
                     </archive>
                 </configuration>

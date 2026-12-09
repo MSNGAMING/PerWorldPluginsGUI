@@ -77,7 +77,7 @@ public final class PluginSelectMenu {
             if (meta != null) {
                 meta.displayName(Component.text(plugin.getName(), NamedTextColor.YELLOW));
                 meta.lore(List.of(
-                        Component.text("Version: " + plugin.getDescription().getVersion(),
+                        Component.text("Version: " + plugin.getPluginMeta().getVersion(),
                                 NamedTextColor.GRAY),
                         Component.text("Click to manage worlds", NamedTextColor.AQUA)
                 ));

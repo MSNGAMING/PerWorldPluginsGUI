@@ -31,7 +31,11 @@ public final class CommandPluginResolver {
 
     /**
      * Rebuilds the index of known commands to their registering plugin names.
+     *
+     * <p>Uses {@link Plugin#getDescription()} to inspect {@code plugin.yml} command
+     * declarations on legacy Bukkit plugins, as {@code PluginMeta} intentionally omits them.
      */
+    @SuppressWarnings("deprecation")
     public synchronized void buildIndex() {
         commandToPluginCache.clear();
         for (Plugin plugin : Bukkit.getPluginManager().getPlugins()) {
